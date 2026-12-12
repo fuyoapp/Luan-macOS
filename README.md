@@ -2,6 +2,8 @@
 
 Distribution repository for **Luan**, a native macOS menu bar app that provides sound cues for coding workflows.
 
+This is where Luan releases are published — downloads, release notes, and the update feed the app checks. Luan isn't open source, so the app's source code isn't here.
+
 - Website: [luan.fuyo.app](https://luan.fuyo.app)
 - Download: [luan.fuyo.app/download](https://luan.fuyo.app/download) · [latest Luan.dmg](https://github.com/onepiece-studio/Luan-macOS/releases/latest/download/Luan.dmg) · [all releases](https://github.com/onepiece-studio/Luan-macOS/releases)
 - Sparkle feed: [appcast.xml](https://raw.githubusercontent.com/onepiece-studio/Luan-macOS/main/appcast.xml)
