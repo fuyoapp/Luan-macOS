@@ -5,18 +5,18 @@ Distribution repository for **Luan**, a native macOS menu bar app that provides 
 This is where Luan releases are published — downloads, release notes, and the update feed the app checks. Luan isn't open source, so the app's source code isn't here.
 
 - Website: [luan.fuyo.app](https://luan.fuyo.app)
-- Download: [luan.fuyo.app/download](https://luan.fuyo.app/download) · [latest Luan.dmg](https://github.com/onepiece-studio/Luan-macOS/releases/latest/download/Luan.dmg) · [all releases](https://github.com/onepiece-studio/Luan-macOS/releases)
-- Sparkle feed: [appcast.xml](https://raw.githubusercontent.com/onepiece-studio/Luan-macOS/main/appcast.xml)
+- Download: [luan.fuyo.app/download](https://luan.fuyo.app/download) · [latest Luan.dmg](https://github.com/fuyoapp/Luan-macOS/releases/latest/download/Luan.dmg) · [all releases](https://github.com/fuyoapp/Luan-macOS/releases)
+- Sparkle feed: [appcast.xml](https://raw.githubusercontent.com/fuyoapp/Luan-macOS/main/appcast.xml)
 
 ## Install with Homebrew
 
 As an alternative to the DMG, install Luan with [Homebrew](https://brew.sh):
 
 ```sh
-brew install --cask onepiece-studio/tap/luan
+brew install --cask fuyoapp/tap/luan
 ```
 
-Homebrew adds the `onepiece-studio/tap` tap automatically. Luan installed this way still updates itself in the app through Sparkle. To uninstall, run `brew uninstall --cask luan`.
+Homebrew adds the `fuyoapp/tap` tap automatically. Luan installed this way still updates itself in the app through Sparkle. To uninstall, run `brew uninstall --cask luan`.
 
 ## Repository scope
 
